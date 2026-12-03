@@ -83492,10 +83492,11 @@
       "imminent_dc": true,
       "outcomes": {
         "5d": {
-          "close": null,
-          "crossed": null,
-          "ret_pct": null,
-          "checked_at": null
+          "close": 19.1,
+          "crossed": true,
+          "ret_pct": 14.71,
+          "actual_date": "2026-12-03",
+          "checked_at": "2026-12-03"
         },
         "15d": {
           "close": null,
@@ -84632,10 +84633,43 @@
           "checked_at": null
         }
       }
+    },
+    {
+      "scan_date": "2026-12-03",
+      "ticker": "4720",
+      "name": "德淵",
+      "market": "tw",
+      "tier": "L2_medium",
+      "entry_price": 23.7,
+      "ema20": 24.0,
+      "dist_pct": 1.25,
+      "adx": 22.3,
+      "rsi": 48.4,
+      "imminent_dc": true,
+      "outcomes": {
+        "5d": {
+          "close": null,
+          "crossed": null,
+          "ret_pct": null,
+          "checked_at": null
+        },
+        "15d": {
+          "close": null,
+          "crossed": null,
+          "ret_pct": null,
+          "checked_at": null
+        },
+        "30d": {
+          "close": null,
+          "crossed": null,
+          "ret_pct": null,
+          "checked_at": null
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-02 23:08:57",
-  "total_candidates": 2368,
+  "last_updated": "2026-12-03 04:13:20",
+  "total_candidates": 2369,
   "stats": {
     "us_L1_strict_dc": {
       "5d": {
@@ -84659,10 +84693,10 @@
     },
     "tw_L1_strict_dc": {
       "5d": {
-        "n": 146,
-        "cross_rate": 45.9,
-        "mean_ret": -0.55,
-        "win_rate": 47.3
+        "n": 147,
+        "cross_rate": 46.3,
+        "mean_ret": -0.45,
+        "win_rate": 47.6
       },
       "15d": {
         "n": 145,
@@ -84798,5 +84832,5 @@
       }
     }
   },
-  "last_outcomes_update": "2026-12-02 23:09:10"
+  "last_outcomes_update": "2026-12-03 04:13:33"
 }
