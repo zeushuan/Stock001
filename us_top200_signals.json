@@ -1,81 +1,58 @@
 {
-  "updated_at": "2026-12-03",
-  "computed_at": "2026-12-04 10:59:09",
+  "updated_at": "2026-12-04",
+  "computed_at": "2026-12-05 03:30:23",
   "top_total": 200,
   "entry": [
     {
       "ticker": "HAS",
       "name": "Hasbro, Inc.",
-      "close": 111.86,
-      "rsi": 47.3,
-      "ema20_cross_days": 39,
-      "delta": 24.1,
-      "sig": "T3 RSI47",
-      "t3_confidence": 0,
-      "t3_confidence_hits": [],
+      "close": 112.62,
+      "rsi": 49.0,
+      "ema20_cross_days": 40,
+      "delta": 23.0,
+      "sig": "T3 RSI49",
+      "t3_confidence": 1,
+      "t3_confidence_hits": [
+        "EMA5上升"
+      ],
       "alerts": []
     },
     {
       "ticker": "VFC",
       "name": "V.F. Corporation",
-      "close": 19.48,
-      "rsi": 48.4,
-      "ema20_cross_days": 35,
-      "delta": 54.4,
+      "close": 19.46,
+      "rsi": 48.2,
+      "ema20_cross_days": 36,
+      "delta": 47.8,
       "sig": "T3 RSI48",
-      "t3_confidence": 2,
+      "t3_confidence": 1,
       "t3_confidence_hits": [
-        "EMA20上升",
-        "EMA5>EMA20"
+        "EMA20上升"
       ],
       "alerts": []
     },
     {
       "ticker": "BLK",
       "name": "BlackRock, Inc.",
-      "close": 1158.36,
-      "rsi": 49.9,
-      "ema20_cross_days": 33,
-      "delta": 9.0,
-      "sig": "T3 RSI50",
-      "t3_confidence": 3,
+      "close": 1144.7,
+      "rsi": 46.7,
+      "ema20_cross_days": 34,
+      "delta": 6.0,
+      "sig": "T3 RSI47",
+      "t3_confidence": 1,
       "t3_confidence_hits": [
-        "EMA20上升",
-        "EMA5上升",
-        "雙均線都升"
+        "EMA5上升"
       ],
       "alerts": []
     },
     {
-      "ticker": "VRSK",
-      "name": "Verisk Analytics, Inc.",
-      "close": 196.76,
-      "rsi": 46.4,
-      "ema20_cross_days": 30,
-      "delta": 11.9,
-      "sig": "T3 RSI46",
-      "t3_confidence": 1,
-      "t3_confidence_hits": [
-        "EMA20上升"
-      ],
-      "alerts": [
-        {
-          "level": 2,
-          "side": "bear",
-          "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
-          "expect": "+2.21% 30d 較弱 (50.4% 漲, 反轉警告)",
-          "quality_score": 30.0
-        }
-      ]
-    },
-    {
       "ticker": "CAR",
       "name": "Avis Budget Group, Inc.",
-      "close": 143.44,
-      "rsi": 71.8,
-      "ema20_cross_days": 6,
-      "delta": 13.2,
-      "sig": "T1 6d",
+      "close": 144.94,
+      "rsi": 72.9,
+      "ema20_cross_days": 7,
+      "delta": 19.1,
+      "sig": "T1 7d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -89,11 +66,11 @@
     {
       "ticker": "MLM",
       "name": "Martin Marietta Materials, Inc.",
-      "close": 561.14,
-      "rsi": 66.2,
-      "ema20_cross_days": 6,
-      "delta": 11.7,
-      "sig": "T1 6d",
+      "close": 555.99,
+      "rsi": 63.2,
+      "ema20_cross_days": 7,
+      "delta": 9.0,
+      "sig": "T1 7d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -107,11 +84,11 @@
     {
       "ticker": "GD",
       "name": "General Dynamics Corporation",
-      "close": 374.17,
-      "rsi": 64.6,
-      "ema20_cross_days": 5,
-      "delta": 5.6,
-      "sig": "T1 5d",
+      "close": 377.11,
+      "rsi": 66.5,
+      "ema20_cross_days": 6,
+      "delta": 6.0,
+      "sig": "T1 6d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -125,11 +102,11 @@
     {
       "ticker": "IBM",
       "name": "International Business Machines Corporat",
-      "close": 274.67,
-      "rsi": 72.2,
-      "ema20_cross_days": 5,
-      "delta": 17.4,
-      "sig": "T1 5d",
+      "close": 270.61,
+      "rsi": 68.2,
+      "ema20_cross_days": 6,
+      "delta": 11.2,
+      "sig": "T1 6d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -141,13 +118,29 @@
       "alerts": []
     },
     {
+      "ticker": "APA",
+      "name": "APA Corporation",
+      "close": 45.36,
+      "rsi": 45.9,
+      "ema20_cross_days": null,
+      "delta": 1.4,
+      "sig": "T3 RSI46",
+      "t3_confidence": 3,
+      "t3_confidence_hits": [
+        "EMA20上升",
+        "EMA5上升",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
       "ticker": "MDT",
       "name": "Medtronic plc.",
-      "close": 92.97,
-      "rsi": 37.5,
+      "close": 94.06,
+      "rsi": 41.3,
       "ema20_cross_days": null,
-      "delta": 1.5,
-      "sig": "T3 RSI38",
+      "delta": 3.4,
+      "sig": "T3 RSI41",
       "t3_confidence": 0,
       "t3_confidence_hits": [],
       "alerts": []
@@ -158,10 +151,28 @@
     {
       "ticker": "BIIB",
       "name": "Biogen Inc.",
-      "close": 308.25,
-      "rsi": 76.9,
+      "close": 301.54,
+      "rsi": 71.9,
       "ema20_cross_days": null,
-      "delta": 43.1,
+      "delta": 38.9,
+      "sig": "—",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "VRSN",
+      "name": "VeriSign, Inc.",
+      "close": 337.42,
+      "rsi": 70.6,
+      "ema20_cross_days": null,
+      "delta": 15.3,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -176,46 +187,10 @@
     {
       "ticker": "BBIO",
       "name": "BridgeBio Pharma, Inc.",
-      "close": 90.56,
-      "rsi": 69.4,
-      "ema20_cross_days": 18,
-      "delta": 24.9,
-      "sig": "—",
-      "t3_confidence": 5,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "DD",
-      "name": "DuPont de Nemours, Inc.",
-      "close": 160.27,
-      "rsi": 66.4,
-      "ema20_cross_days": 25,
-      "delta": 25.9,
-      "sig": "—",
-      "t3_confidence": 5,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "LNG",
-      "name": "Cheniere Energy, Inc.",
-      "close": 323.51,
-      "rsi": 66.1,
-      "ema20_cross_days": null,
-      "delta": 16.4,
+      "close": 90.75,
+      "rsi": 69.6,
+      "ema20_cross_days": 19,
+      "delta": 25.3,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -230,10 +205,10 @@
     {
       "ticker": "TKO",
       "name": "TKO Group Holdings, Inc. Class A",
-      "close": 203.96,
-      "rsi": 65.6,
-      "ema20_cross_days": 17,
-      "delta": 7.6,
+      "close": 208.37,
+      "rsi": 68.9,
+      "ema20_cross_days": 18,
+      "delta": 9.5,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -248,10 +223,10 @@
     {
       "ticker": "USFD",
       "name": "US Foods Holding Corp.",
-      "close": 113.43,
-      "rsi": 65.6,
-      "ema20_cross_days": 31,
-      "delta": 18.1,
+      "close": 114.16,
+      "rsi": 67.0,
+      "ema20_cross_days": 32,
+      "delta": 19.7,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -264,12 +239,12 @@
       "alerts": []
     },
     {
-      "ticker": "ASND",
-      "name": "Ascendis Pharma A/S",
-      "close": 280.47,
-      "rsi": 63.4,
-      "ema20_cross_days": 21,
-      "delta": 7.4,
+      "ticker": "DD",
+      "name": "DuPont de Nemours, Inc.",
+      "close": 160.72,
+      "rsi": 66.8,
+      "ema20_cross_days": 26,
+      "delta": 26.6,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -282,30 +257,12 @@
       "alerts": []
     },
     {
-      "ticker": "SPOT",
-      "name": "Spotify Technology S.A.",
-      "close": 629.89,
-      "rsi": 63.2,
-      "ema20_cross_days": 39,
-      "delta": 20.7,
-      "sig": "—",
-      "t3_confidence": 5,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "IDXX",
-      "name": "IDEXX Laboratories, Inc.",
-      "close": 712.05,
-      "rsi": 63.0,
-      "ema20_cross_days": 29,
-      "delta": 40.6,
+      "ticker": "LNG",
+      "name": "Cheniere Energy, Inc.",
+      "close": 324.61,
+      "rsi": 66.7,
+      "ema20_cross_days": null,
+      "delta": 16.6,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -320,10 +277,10 @@
     {
       "ticker": "LH",
       "name": "Labcorp Holdings Inc.",
-      "close": 376.57,
-      "rsi": 62.9,
+      "close": 381.83,
+      "rsi": 66.4,
       "ema20_cross_days": null,
-      "delta": 22.7,
+      "delta": 22.6,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -338,10 +295,28 @@
     {
       "ticker": "DUK",
       "name": "Duke Energy Corporation (Holding Company",
-      "close": 131.35,
-      "rsi": 62.8,
-      "ema20_cross_days": 27,
-      "delta": 10.0,
+      "close": 132.17,
+      "rsi": 65.4,
+      "ema20_cross_days": 28,
+      "delta": 10.7,
+      "sig": "—",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "IDXX",
+      "name": "IDEXX Laboratories, Inc.",
+      "close": 721.02,
+      "rsi": 65.1,
+      "ema20_cross_days": 30,
+      "delta": 42.9,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -356,26 +331,10 @@
     {
       "ticker": "COST",
       "name": "Costco Wholesale Corporation",
-      "close": 1095.26,
-      "rsi": 61.6,
-      "ema20_cross_days": 35,
-      "delta": 21.4,
-      "sig": "—",
-      "t3_confidence": 3,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5>EMA20"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "AEE",
-      "name": "Ameren Corporation",
-      "close": 114.24,
-      "rsi": 60.3,
-      "ema20_cross_days": 25,
-      "delta": 8.9,
+      "close": 1105.04,
+      "rsi": 64.4,
+      "ema20_cross_days": 36,
+      "delta": 22.1,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -388,12 +347,12 @@
       "alerts": []
     },
     {
-      "ticker": "FDX",
-      "name": "FedEx Corporation",
-      "close": 324.91,
-      "rsi": 60.0,
-      "ema20_cross_days": 21,
-      "delta": 4.2,
+      "ticker": "ASND",
+      "name": "Ascendis Pharma A/S",
+      "close": 281.35,
+      "rsi": 63.9,
+      "ema20_cross_days": 22,
+      "delta": 6.8,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -406,48 +365,12 @@
       "alerts": []
     },
     {
-      "ticker": "TDG",
-      "name": "Transdigm Group Incorporated",
-      "close": 1219.12,
-      "rsi": 60.0,
-      "ema20_cross_days": 19,
-      "delta": 8.2,
-      "sig": "—",
-      "t3_confidence": 5,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "CME",
-      "name": "CME Group Inc.",
-      "close": 317.08,
-      "rsi": 59.6,
-      "ema20_cross_days": null,
-      "delta": 15.7,
-      "sig": "—",
-      "t3_confidence": 5,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde plc",
-      "close": 528.14,
-      "rsi": 59.0,
-      "ema20_cross_days": 33,
-      "delta": 14.4,
+      "ticker": "SPOT",
+      "name": "Spotify Technology S.A.",
+      "close": 630.52,
+      "rsi": 63.4,
+      "ema20_cross_days": 40,
+      "delta": 19.9,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -462,10 +385,10 @@
     {
       "ticker": "DLTR",
       "name": "Dollar Tree, Inc.",
-      "close": 148.4,
-      "rsi": 58.9,
-      "ema20_cross_days": 30,
-      "delta": 25.1,
+      "close": 152.82,
+      "rsi": 62.5,
+      "ema20_cross_days": 31,
+      "delta": 29.3,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -478,12 +401,12 @@
       "alerts": []
     },
     {
-      "ticker": "APP",
-      "name": "Applovin Corporation",
-      "close": 400.83,
-      "rsi": 58.7,
-      "ema20_cross_days": 15,
-      "delta": 27.5,
+      "ticker": "CME",
+      "name": "CME Group Inc.",
+      "close": 319.43,
+      "rsi": 61.6,
+      "ema20_cross_days": null,
+      "delta": 15.9,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -496,12 +419,12 @@
       "alerts": []
     },
     {
-      "ticker": "TPR",
-      "name": "Tapestry, Inc.",
-      "close": 131.94,
-      "rsi": 58.1,
-      "ema20_cross_days": 16,
-      "delta": 13.9,
+      "ticker": "COR",
+      "name": "Cencora, Inc.",
+      "close": 358.81,
+      "rsi": 61.1,
+      "ema20_cross_days": null,
+      "delta": 11.6,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -516,98 +439,10 @@
     {
       "ticker": "AJG",
       "name": "Arthur J. Gallagher & Co.",
-      "close": 287.73,
-      "rsi": 58.0,
-      "ema20_cross_days": 31,
-      "delta": 18.3,
-      "sig": "—",
-      "t3_confidence": 5,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "RL",
-      "name": "Ralph Lauren Corporation",
-      "close": 404.56,
-      "rsi": 57.8,
-      "ema20_cross_days": 35,
-      "delta": 20.2,
-      "sig": "—",
-      "t3_confidence": 5,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "EXC",
-      "name": "Exelon Corporation",
-      "close": 46.26,
-      "rsi": 57.6,
-      "ema20_cross_days": 24,
-      "delta": 6.6,
-      "sig": "—",
-      "t3_confidence": 3,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5>EMA20"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "COR",
-      "name": "Cencora, Inc.",
-      "close": 352.2,
-      "rsi": 56.7,
-      "ema20_cross_days": null,
-      "delta": 9.7,
-      "sig": "—",
-      "t3_confidence": 5,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "TXT",
-      "name": "Textron Inc.",
-      "close": 83.67,
-      "rsi": 55.3,
-      "ema20_cross_days": 20,
-      "delta": 5.6,
-      "sig": "—",
-      "t3_confidence": 5,
-      "t3_confidence_hits": [
-        "close>EMA20",
-        "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "CB",
-      "name": "Chubb Limited ",
-      "close": 373.87,
-      "rsi": 54.6,
-      "ema20_cross_days": 35,
-      "delta": 10.4,
+      "close": 290.77,
+      "rsi": 60.2,
+      "ema20_cross_days": 32,
+      "delta": 21.0,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -622,10 +457,166 @@
     {
       "ticker": "LLY",
       "name": "Eli Lilly and Company",
-      "close": 1390.95,
-      "rsi": 54.4,
+      "close": 1424.07,
+      "rsi": 59.6,
       "ema20_cross_days": null,
-      "delta": 23.9,
+      "delta": 27.6,
+      "sig": "—",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc",
+      "close": 528.92,
+      "rsi": 59.5,
+      "ema20_cross_days": 34,
+      "delta": 13.4,
+      "sig": "—",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "TDG",
+      "name": "Transdigm Group Incorporated",
+      "close": 1216.82,
+      "rsi": 59.4,
+      "ema20_cross_days": 20,
+      "delta": 6.7,
+      "sig": "—",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "FDX",
+      "name": "FedEx Corporation",
+      "close": 324.28,
+      "rsi": 59.3,
+      "ema20_cross_days": 22,
+      "delta": 3.9,
+      "sig": "—",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "RSG",
+      "name": "Republic Services, Inc.",
+      "close": 251.3,
+      "rsi": 58.0,
+      "ema20_cross_days": 37,
+      "delta": 12.8,
+      "sig": "—",
+      "t3_confidence": 3,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5>EMA20"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "CB",
+      "name": "Chubb Limited ",
+      "close": 377.29,
+      "rsi": 57.7,
+      "ema20_cross_days": 36,
+      "delta": 11.5,
+      "sig": "—",
+      "t3_confidence": 3,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5>EMA20"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "AEE",
+      "name": "Ameren Corporation",
+      "close": 113.76,
+      "rsi": 57.6,
+      "ema20_cross_days": 26,
+      "delta": 8.4,
+      "sig": "—",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "MCK",
+      "name": "McKesson Corporation",
+      "close": 1073.8,
+      "rsi": 57.4,
+      "ema20_cross_days": null,
+      "delta": 21.8,
+      "sig": "—",
+      "t3_confidence": 3,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5>EMA20"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "APP",
+      "name": "Applovin Corporation",
+      "close": 387.49,
+      "rsi": 54.8,
+      "ema20_cross_days": 16,
+      "delta": 19.6,
+      "sig": "—",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "RL",
+      "name": "Ralph Lauren Corporation",
+      "close": 399.97,
+      "rsi": 54.8,
+      "ema20_cross_days": 36,
+      "delta": 18.0,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -640,10 +631,10 @@
     {
       "ticker": "KHC",
       "name": "The Kraft Heinz Company",
-      "close": 25.45,
-      "rsi": 53.9,
-      "ema20_cross_days": 20,
-      "delta": 4.3,
+      "close": 25.54,
+      "rsi": 54.7,
+      "ema20_cross_days": 21,
+      "delta": 3.8,
       "sig": "—",
       "t3_confidence": 3,
       "t3_confidence_hits": [
@@ -654,15 +645,16 @@
       "alerts": []
     },
     {
-      "ticker": "RSG",
-      "name": "Republic Services, Inc.",
-      "close": 247.2,
-      "rsi": 52.4,
-      "ema20_cross_days": 36,
-      "delta": 11.8,
+      "ticker": "EXC",
+      "name": "Exelon Corporation",
+      "close": 45.96,
+      "rsi": 54.0,
+      "ema20_cross_days": 25,
+      "delta": 6.5,
       "sig": "—",
-      "t3_confidence": 2,
+      "t3_confidence": 3,
       "t3_confidence_hits": [
+        "close>EMA20",
         "EMA20上升",
         "EMA5>EMA20"
       ],
@@ -677,80 +669,46 @@
       ]
     },
     {
-      "ticker": "MCK",
-      "name": "McKesson Corporation",
-      "close": 1054.86,
-      "rsi": 52.3,
-      "ema20_cross_days": null,
-      "delta": 19.8,
+      "ticker": "TXT",
+      "name": "Textron Inc.",
+      "close": 83.29,
+      "rsi": 53.8,
+      "ema20_cross_days": 21,
+      "delta": 2.8,
       "sig": "—",
-      "t3_confidence": 2,
+      "t3_confidence": 5,
       "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "VRSK",
+      "name": "Verisk Analytics, Inc.",
+      "close": 202.52,
+      "rsi": 52.6,
+      "ema20_cross_days": 31,
+      "delta": 14.9,
+      "sig": "—",
+      "t3_confidence": 3,
+      "t3_confidence_hits": [
+        "close>EMA20",
         "EMA20上升",
         "EMA5>EMA20"
       ],
-      "alerts": [
-        {
-          "level": 2,
-          "side": "bear",
-          "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
-          "expect": "+2.21% 30d 較弱 (50.4% 漲, 反轉警告)",
-          "quality_score": 30.0
-        }
-      ]
-    },
-    {
-      "ticker": "MTD",
-      "name": "Mettler-Toledo International, Inc.",
-      "close": 1697.7,
-      "rsi": 52.2,
-      "ema20_cross_days": null,
-      "delta": 32.6,
-      "sig": "—",
-      "t3_confidence": 1,
-      "t3_confidence_hits": [
-        "close>EMA20"
-      ],
-      "alerts": [
-        {
-          "level": 2,
-          "side": "bear",
-          "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
-          "expect": "+2.21% 30d 較弱 (50.4% 漲, 反轉警告)",
-          "quality_score": 30.0
-        }
-      ]
-    },
-    {
-      "ticker": "WRB",
-      "name": "W.R. Berkley Corporation",
-      "close": 76.63,
-      "rsi": 50.5,
-      "ema20_cross_days": 38,
-      "delta": 9.4,
-      "sig": "—",
-      "t3_confidence": 2,
-      "t3_confidence_hits": [
-        "EMA20上升",
-        "EMA5>EMA20"
-      ],
-      "alerts": [
-        {
-          "level": 2,
-          "side": "bear",
-          "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
-          "expect": "+2.21% 30d 較弱 (50.4% 漲, 反轉警告)",
-          "quality_score": 30.0
-        }
-      ]
+      "alerts": []
     },
     {
       "ticker": "WMT",
       "name": "Walmart Inc.",
-      "close": 126.04,
-      "rsi": 50.4,
-      "ema20_cross_days": 34,
-      "delta": 19.2,
+      "close": 126.76,
+      "rsi": 52.2,
+      "ema20_cross_days": 35,
+      "delta": 18.3,
       "sig": "—",
       "t3_confidence": 2,
       "t3_confidence_hits": [
@@ -758,74 +716,105 @@
         "EMA5>EMA20"
       ],
       "alerts": []
+    },
+    {
+      "ticker": "WRB",
+      "name": "W.R. Berkley Corporation",
+      "close": 76.89,
+      "rsi": 51.8,
+      "ema20_cross_days": 39,
+      "delta": 10.0,
+      "sig": "—",
+      "t3_confidence": 2,
+      "t3_confidence_hits": [
+        "EMA20上升",
+        "EMA5>EMA20"
+      ],
+      "alerts": [
+        {
+          "level": 2,
+          "side": "bear",
+          "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
+          "expect": "+2.21% 30d 較弱 (50.4% 漲, 反轉警告)",
+          "quality_score": 30.0
+        }
+      ]
+    },
+    {
+      "ticker": "TPR",
+      "name": "Tapestry, Inc.",
+      "close": 128.29,
+      "rsi": 51.7,
+      "ema20_cross_days": 17,
+      "delta": 8.3,
+      "sig": "—",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
     }
   ],
-  "wait_count": 154,
+  "wait_count": 153,
   "alerts": [
     {
       "ticker": "MSTR",
       "name": "Strategy Inc",
-      "close": 70.96,
+      "close": 64.4,
       "level": 3,
       "side": "bull",
-      "tag": "BB Expansion 突放（空頭末段反轉）BW=81.7%",
+      "tag": "BB Expansion 突放（空頭末段反轉）BW=83.8%",
       "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 81.66853981589576
+      "quality_score": 83.78522903752426
     },
     {
       "ticker": "MDB",
       "name": "MongoDB, Inc.",
-      "close": 260.02,
+      "close": 260.09,
       "level": 3,
       "side": "bull",
-      "tag": "BB %B -0.10<0 過冷反彈（空頭觸底）",
+      "tag": "BB %B -0.00<0 過冷反彈（空頭觸底）",
       "expect": "+2.84% 30d (55.5% 漲, 空頭超賣)",
-      "quality_score": 59.666276966751596
+      "quality_score": 50.383736268507704
     },
     {
       "ticker": "INTU",
       "name": "Intuit Inc.",
-      "close": 272.51,
+      "close": 276.65,
       "level": 3,
       "side": "bull",
-      "tag": "BB Expansion 突放（空頭末段反轉）BW=43.2%",
+      "tag": "BB Expansion 突放（空頭末段反轉）BW=42.1%",
       "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 43.22227391933472
+      "quality_score": 42.09416650482919
     },
     {
       "ticker": "SAP",
       "name": "SAP  SE ADS",
-      "close": 202.2,
+      "close": 204.46,
       "level": 3,
       "side": "bull",
-      "tag": "BB Expansion 突放（空頭末段反轉）BW=27.4%",
+      "tag": "BB Expansion 突放（空頭末段反轉）BW=26.1%",
       "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 27.449106221192004
-    },
-    {
-      "ticker": "GS",
-      "name": "Goldman Sachs Group, Inc. (The)",
-      "close": 842.57,
-      "level": 3,
-      "side": "bull",
-      "tag": "BB Expansion 突放（空頭末段反轉）BW=19.4%",
-      "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 19.42326378852646
+      "quality_score": 26.08997598192601
     },
     {
       "ticker": "HBAN",
       "name": "Huntington Bancshares Incorporated",
-      "close": 14.34,
+      "close": 14.3,
       "level": 3,
       "side": "bull",
-      "tag": "BB Expansion 突放（空頭末段反轉）BW=14.2%",
+      "tag": "BB Expansion 突放（空頭末段反轉）BW=14.8%",
       "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 14.185509181215746
+      "quality_score": 14.798527604966088
     },
     {
-      "ticker": "MCK",
-      "name": "McKesson Corporation",
-      "close": 1054.86,
+      "ticker": "EXC",
+      "name": "Exelon Corporation",
+      "close": 45.96,
       "level": 2,
       "side": "bear",
       "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
@@ -835,7 +824,7 @@
     {
       "ticker": "MTD",
       "name": "Mettler-Toledo International, Inc.",
-      "close": 1697.7,
+      "close": 1711.17,
       "level": 2,
       "side": "bear",
       "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
@@ -845,47 +834,17 @@
     {
       "ticker": "OSK",
       "name": "Oshkosh Corporation (Holding Company)Com",
-      "close": 140.79,
+      "close": 141.27,
       "level": 2,
       "side": "bull",
       "tag": "BB W 底（雙觸下軌+二次更高+突破中軌）",
       "expect": "+2.73% 30d (53.9% 漲, PF 2.10)",
-      "quality_score": 30.0
-    },
-    {
-      "ticker": "RSG",
-      "name": "Republic Services, Inc.",
-      "close": 247.2,
-      "level": 2,
-      "side": "bear",
-      "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
-      "expect": "+2.21% 30d 較弱 (50.4% 漲, 反轉警告)",
-      "quality_score": 30.0
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc. ",
-      "close": 424.76,
-      "level": 2,
-      "side": "bull",
-      "tag": "BB W 底（雙觸下軌+二次更高+突破中軌）",
-      "expect": "+2.73% 30d (53.9% 漲, PF 2.10)",
-      "quality_score": 30.0
-    },
-    {
-      "ticker": "VRSK",
-      "name": "Verisk Analytics, Inc.",
-      "close": 196.76,
-      "level": 2,
-      "side": "bear",
-      "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
-      "expect": "+2.21% 30d 較弱 (50.4% 漲, 反轉警告)",
       "quality_score": 30.0
     },
     {
       "ticker": "WAB",
       "name": "Westinghouse Air Brake Technologies Corp",
-      "close": 301.96,
+      "close": 298.66,
       "level": 2,
       "side": "bull",
       "tag": "BB W 底（雙觸下軌+二次更高+突破中軌）",
@@ -895,7 +854,7 @@
     {
       "ticker": "WRB",
       "name": "W.R. Berkley Corporation",
-      "close": 76.63,
+      "close": 76.89,
       "level": 2,
       "side": "bear",
       "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
@@ -903,44 +862,24 @@
       "quality_score": 30.0
     },
     {
-      "ticker": "LSCC",
-      "name": "Lattice Semiconductor Corporation",
-      "close": 143.97,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.24>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 23.84961668628509
-    },
-    {
       "ticker": "FTNT",
       "name": "Fortinet, Inc.",
-      "close": 164.58,
+      "close": 178.25,
       "level": "imm_bear",
       "side": "bear",
       "tag": "空頭+%B 1.22>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 22.027470067886952
+      "quality_score": 22.2492158101077
     },
     {
-      "ticker": "WMB",
-      "name": "Williams Companies, Inc. (The)",
-      "close": 73.83,
+      "ticker": "XYL",
+      "name": "Xylem Inc.",
+      "close": 100.37,
       "level": "imm_bear",
       "side": "bear",
-      "tag": "空頭+%B 1.11>1（假突破，反彈將失敗）",
+      "tag": "空頭+%B 1.01>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 11.348991449073083
-    },
-    {
-      "ticker": "PWR",
-      "name": "Quanta Services, Inc.",
-      "close": 680.28,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.02>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 1.65182559130983
+      "quality_score": 1.1856664396631373
     }
   ],
   "source": "cloud (yfinance live)"
