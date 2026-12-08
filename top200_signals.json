@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-08",
-  "computed_at": "2026-12-08 07:31:08",
+  "computed_at": "2026-12-08 16:57:13",
   "top200_total": 200,
   "entry": [],
   "exit": [],
@@ -8,14 +8,13 @@
     {
       "ticker": "6225",
       "name": "天瀚",
-      "close": 110.0,
-      "rsi": 77.6,
+      "close": NaN,
+      "rsi": 74.8,
       "ema20_cross_days": null,
-      "delta": 48.0,
+      "delta": NaN,
       "sig": "—",
-      "t3_confidence": 5,
+      "t3_confidence": 4,
       "t3_confidence_hits": [
-        "close>EMA20",
         "EMA20上升",
         "EMA5上升",
         "EMA5>EMA20",
@@ -26,14 +25,13 @@
     {
       "ticker": "2597",
       "name": "潤弘",
-      "close": 199.5,
-      "rsi": 69.9,
+      "close": NaN,
+      "rsi": 66.5,
       "ema20_cross_days": 17,
-      "delta": 16.0,
+      "delta": NaN,
       "sig": "—",
-      "t3_confidence": 5,
+      "t3_confidence": 4,
       "t3_confidence_hits": [
-        "close>EMA20",
         "EMA20上升",
         "EMA5上升",
         "EMA5>EMA20",
@@ -44,53 +42,60 @@
     {
       "ticker": "1476",
       "name": "儒鴻",
-      "close": 401.5,
-      "rsi": 67.4,
+      "close": NaN,
+      "rsi": 52.2,
       "ema20_cross_days": 31,
-      "delta": 38.4,
+      "delta": NaN,
       "sig": "—",
-      "t3_confidence": 5,
+      "t3_confidence": 2,
       "t3_confidence_hits": [
-        "close>EMA20",
         "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
+        "EMA5>EMA20"
       ],
       "alerts": []
     }
   ],
-  "wait_count": 194,
+  "wait_count": 195,
   "alerts": [
     {
       "ticker": "2881",
       "name": "富邦金",
-      "close": 125.5,
+      "close": NaN,
       "level": 3,
       "side": "bull",
-      "tag": "BB Expansion 突放（空頭末段反轉）BW=30.6%",
+      "tag": "BB Expansion 突放（空頭末段反轉）BW=29.2%",
       "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 30.57857700124908
+      "quality_score": 29.182574314930825
     },
     {
       "ticker": "2891",
       "name": "中信金",
-      "close": 61.7,
+      "close": NaN,
       "level": 3,
       "side": "bull",
-      "tag": "BB Expansion 突放（空頭末段反轉）BW=30.4%",
+      "tag": "BB Expansion 突放（空頭末段反轉）BW=29.2%",
       "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 30.43751309136404
+      "quality_score": 29.15452495592409
     },
     {
-      "ticker": "9911",
-      "name": "櫻花",
-      "close": 78.7,
-      "level": "imm_bear",
+      "ticker": "2607",
+      "name": "榮運",
+      "close": NaN,
+      "level": 2,
+      "side": "bull",
+      "tag": "BB W 底（雙觸下軌+二次更高+突破中軌）",
+      "expect": "+2.73% 30d (53.9% 漲, PF 2.10)",
+      "quality_score": 30.0
+    },
+    {
+      "ticker": "4571",
+      "name": "鈞興-KY",
+      "close": NaN,
+      "level": 2,
       "side": "bear",
-      "tag": "空頭+%B 1.05>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 4.915579274383049
+      "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
+      "expect": "+2.21% 30d 較弱 (50.4% 漲, 反轉警告)",
+      "quality_score": 30.0
     }
   ],
   "source": "cloud (yfinance live)"
