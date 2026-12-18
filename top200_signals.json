@@ -1,10 +1,28 @@
 {
   "updated_at": "2026-12-17",
-  "computed_at": "2026-12-17 11:48:47",
+  "computed_at": "2026-12-18 01:19:57",
   "top200_total": 200,
   "entry": [],
   "exit": [],
   "hold": [
+    {
+      "ticker": "1476",
+      "name": "儒鴻",
+      "close": 396.5,
+      "rsi": 60.4,
+      "ema20_cross_days": 38,
+      "delta": 42.1,
+      "sig": "—",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
     {
       "ticker": "6225",
       "name": "天瀚",
@@ -68,7 +86,7 @@
       "side": "bull",
       "tag": "BB %B -0.00<0 過冷反彈（空頭觸底）",
       "expect": "+2.84% 30d (55.5% 漲, 空頭超賣)",
-      "quality_score": 50.25499799398489
+      "quality_score": 50.25499799398674
     },
     {
       "ticker": "6919",
@@ -78,7 +96,7 @@
       "side": "bull",
       "tag": "BB Expansion 突放（空頭末段反轉）BW=45.3%",
       "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 45.27997048056442
+      "quality_score": 45.27997048056947
     },
     {
       "ticker": "4414",
@@ -88,7 +106,7 @@
       "side": "bull",
       "tag": "底部十字星 + RSI 23≤25 + ADX↑",
       "expect": "+7.02% 30d (67.4% 漲)",
-      "quality_score": 26.995753314262103
+      "quality_score": 26.995753272954943
     },
     {
       "ticker": "6285",
@@ -98,7 +116,7 @@
       "side": "bear",
       "tag": "空頭+%B 1.16>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 16.465233789339123
+      "quality_score": 16.46523378933918
     },
     {
       "ticker": "1795",
@@ -108,7 +126,7 @@
       "side": "bear",
       "tag": "空頭+%B 1.15>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 15.40916851585132
+      "quality_score": 15.409168515851789
     },
     {
       "ticker": "3005",
@@ -118,7 +136,7 @@
       "side": "bear",
       "tag": "空頭+%B 1.07>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 7.49219772230289
+      "quality_score": 7.492197722302123
     },
     {
       "ticker": "6550",
@@ -138,7 +156,7 @@
       "side": "bear",
       "tag": "空頭+%B 1.04>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 4.018715185557269
+      "quality_score": 4.018715185562385
     },
     {
       "ticker": "2374",
@@ -148,7 +166,7 @@
       "side": "bear",
       "tag": "空頭+%B 1.03>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 2.577286932086082
+      "quality_score": 2.57728693208594
     },
     {
       "ticker": "3702",
@@ -158,7 +176,7 @@
       "side": "bear",
       "tag": "空頭+%B 1.02>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 1.9665635030106614
+      "quality_score": 1.966563503010363
     }
   ],
   "source": "cloud (yfinance live)"
