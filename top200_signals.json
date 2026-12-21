@@ -1,30 +1,16 @@
 {
-  "updated_at": "2026-12-18",
-  "computed_at": "2026-12-19 01:07:54",
+  "updated_at": "2026-12-21",
+  "computed_at": "2026-12-21 13:20:13",
   "top200_total": 200,
   "entry": [
     {
-      "ticker": "2597",
-      "name": "潤弘",
-      "close": 189.0,
-      "rsi": 49.2,
-      "ema20_cross_days": 25,
-      "delta": 12.2,
-      "sig": "T3 RSI49",
-      "t3_confidence": 1,
-      "t3_confidence_hits": [
-        "EMA5>EMA20"
-      ],
-      "alerts": []
-    },
-    {
-      "ticker": "2889",
-      "name": "國票金",
-      "close": 13.7,
-      "rsi": 31.2,
-      "ema20_cross_days": -23,
-      "delta": -18.7,
-      "sig": "T3 RSI31",
+      "ticker": "4414",
+      "name": "如興",
+      "close": 5.89,
+      "rsi": 25.8,
+      "ema20_cross_days": null,
+      "delta": -29.4,
+      "sig": "T3 RSI26",
       "t3_confidence": 0,
       "t3_confidence_hits": [],
       "alerts": []
@@ -37,16 +23,29 @@
       "name": "儒鴻",
       "close": 390.5,
       "rsi": 57.2,
-      "ema20_cross_days": 39,
-      "delta": 42.5,
+      "ema20_cross_days": 40,
+      "delta": 39.0,
       "sig": "—",
-      "t3_confidence": 5,
+      "t3_confidence": 3,
       "t3_confidence_hits": [
         "close>EMA20",
         "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
+        "EMA5>EMA20"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "2597",
+      "name": "潤弘",
+      "close": 192.5,
+      "rsi": 53.0,
+      "ema20_cross_days": 26,
+      "delta": 14.2,
+      "sig": "—",
+      "t3_confidence": 2,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA5>EMA20"
       ],
       "alerts": []
     }
@@ -54,134 +53,134 @@
   "wait_count": 195,
   "alerts": [
     {
-      "ticker": "1471",
-      "name": "首利",
-      "close": 6.72,
-      "level": 4,
-      "side": "bull",
-      "tag": "倒鎚 + 距 SMA200 -34%",
-      "expect": "+7.85% 30d (64.5% 漲)",
-      "quality_score": 33.56762804953497
-    },
-    {
       "ticker": "1309",
       "name": "台達化",
-      "close": 9.88,
+      "close": 10.1,
       "level": 4,
       "side": "bull",
-      "tag": "倒鎚 + 距 SMA200 -33%",
+      "tag": "倒鎚 + 距 SMA200 -32%",
       "expect": "+7.85% 30d (64.5% 漲)",
-      "quality_score": 33.15788339425295
+      "quality_score": 31.594290736125195
     },
     {
       "ticker": "6550",
       "name": "北極星藥業-KY",
-      "close": 17.75,
+      "close": 17.3,
       "level": 3,
       "side": "bull",
-      "tag": "BB Expansion 突放（空頭末段反轉）BW=71.2%",
+      "tag": "BB Expansion 突放（空頭末段反轉）BW=72.5%",
       "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 71.21727554673794
+      "quality_score": 72.483516488498
     },
     {
-      "ticker": "6919",
-      "name": "康霈*",
-      "close": 85.4,
-      "level": 3,
+      "ticker": "2801",
+      "name": "彰銀",
+      "close": 23.55,
+      "level": "imm_bull",
       "side": "bull",
-      "tag": "BB Expansion 突放（空頭末段反轉）BW=47.4%",
-      "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 47.37505568358453
-    },
-    {
-      "ticker": "4169",
-      "name": "泰宗",
-      "close": 116.0,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.27>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 26.558996263297388
-    },
-    {
-      "ticker": "2233",
-      "name": "宇隆",
-      "close": 114.0,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.14>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 14.464662542638223
-    },
-    {
-      "ticker": "2049",
-      "name": "上銀",
-      "close": 348.0,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.11>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 11.15663140772753
-    },
-    {
-      "ticker": "1795",
-      "name": "美時",
-      "close": 176.5,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.10>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 9.959416045125025
-    },
-    {
-      "ticker": "1519",
-      "name": "華城",
-      "close": 617.0,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.06>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 5.696795599998765
+      "tag": "即將: 倒鎚 + RSI 29（差 4.3 點到極強）",
+      "expect": "RSI 再降到≤25 即達 ★★★★★",
+      "quality_score": 16.341031771956715
     },
     {
       "ticker": "3005",
       "name": "神基",
-      "close": 110.0,
+      "close": 121.0,
       "level": "imm_bear",
       "side": "bear",
-      "tag": "空頭+%B 1.04>1（假突破，反彈將失敗）",
+      "tag": "空頭+%B 1.32>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 4.087319346071624
-    },
-    {
-      "ticker": "1720",
-      "name": "生達",
-      "close": 54.7,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.04>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 3.783690304833769
-    },
-    {
-      "ticker": "6285",
-      "name": "啟碁",
-      "close": 252.0,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.03>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 3.4160214134832216
+      "quality_score": 32.391081235671265
     },
     {
       "ticker": "3706",
       "name": "神達",
-      "close": 65.3,
+      "close": 69.7,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.27>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "quality_score": 26.925321306883347
+    },
+    {
+      "ticker": "2049",
+      "name": "上銀",
+      "close": 382.5,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.23>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "quality_score": 22.880910718819592
+    },
+    {
+      "ticker": "3694",
+      "name": "海華",
+      "close": 41.4,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.15>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "quality_score": 14.942466135627328
+    },
+    {
+      "ticker": "2609",
+      "name": "陽明",
+      "close": 60.3,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.11>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "quality_score": 11.122197751677092
+    },
+    {
+      "ticker": "2451",
+      "name": "創見",
+      "close": 280.5,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.11>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "quality_score": 11.009273531458547
+    },
+    {
+      "ticker": "6691",
+      "name": "洋基工程",
+      "close": 596.0,
       "level": "imm_bear",
       "side": "bear",
       "tag": "空頭+%B 1.03>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 3.290623368399693
+      "quality_score": 3.204271572719719
+    },
+    {
+      "ticker": "2364",
+      "name": "倫飛",
+      "close": 51.6,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.03>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "quality_score": 2.962565356876752
+    },
+    {
+      "ticker": "1720",
+      "name": "生達",
+      "close": 54.9,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.01>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "quality_score": 1.2374489746230495
+    },
+    {
+      "ticker": "1519",
+      "name": "華城",
+      "close": 619.0,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.00>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "quality_score": 0.13380134136782829
     }
   ],
   "source": "cloud (yfinance live)"
