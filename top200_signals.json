@@ -1,16 +1,70 @@
 {
-  "updated_at": "2026-12-23",
-  "computed_at": "2026-12-23 12:31:17",
+  "updated_at": "2026-12-24",
+  "computed_at": "2026-12-24 02:20:46",
   "top200_total": 200,
   "entry": [
     {
       "ticker": "6214",
       "name": "精誠",
-      "close": 235.0,
-      "rsi": 76.3,
-      "ema20_cross_days": 5,
-      "delta": 24.3,
-      "sig": "T1 5d",
+      "close": 231.5,
+      "rsi": 73.3,
+      "ema20_cross_days": 6,
+      "delta": 23.1,
+      "sig": "T1 6d",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "3005",
+      "name": "神基",
+      "close": 122.5,
+      "rsi": 70.4,
+      "ema20_cross_days": 1,
+      "delta": 5.2,
+      "sig": "T1 1d",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "3023",
+      "name": "信邦",
+      "close": 329.0,
+      "rsi": 71.7,
+      "ema20_cross_days": 1,
+      "delta": 7.2,
+      "sig": "T1 1d",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "6550",
+      "name": "北極星藥業-KY",
+      "close": 19.0,
+      "rsi": 66.2,
+      "ema20_cross_days": 1,
+      "delta": 6.4,
+      "sig": "T1 1d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -25,12 +79,12 @@
   "exit": [],
   "hold": [
     {
-      "ticker": "1476",
-      "name": "儒鴻",
-      "close": 386.5,
-      "rsi": 54.0,
-      "ema20_cross_days": 42,
-      "delta": 41.6,
+      "ticker": "4576",
+      "name": "大銀微系統",
+      "close": 289.5,
+      "rsi": 63.0,
+      "ema20_cross_days": 12,
+      "delta": 22.7,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -41,109 +95,65 @@
         "雙均線都升"
       ],
       "alerts": []
+    },
+    {
+      "ticker": "1476",
+      "name": "儒鴻",
+      "close": 388.0,
+      "rsi": 54.7,
+      "ema20_cross_days": 43,
+      "delta": 41.6,
+      "sig": "—",
+      "t3_confidence": 3,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5>EMA20"
+      ],
+      "alerts": []
     }
   ],
-  "wait_count": 195,
+  "wait_count": 192,
   "alerts": [
-    {
-      "ticker": "6550",
-      "name": "北極星藥業-KY",
-      "close": 20.9,
-      "level": 3,
-      "side": "bull",
-      "tag": "BB Expansion 突放（空頭末段反轉）BW=83.8%",
-      "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
-      "quality_score": 83.78544498097601
-    },
-    {
-      "ticker": "2383",
-      "name": "台光電",
-      "close": 3090.0,
-      "level": 3,
-      "side": "bull",
-      "tag": "BB %B -0.04<0 過冷反彈（空頭觸底）",
-      "expect": "+2.84% 30d (55.5% 漲, 空頭超賣)",
-      "quality_score": 54.3491417949516
-    },
-    {
-      "ticker": "6830",
-      "name": "汎銓",
-      "close": 292.0,
-      "level": 3,
-      "side": "bull",
-      "tag": "BB %B -0.01<0 過冷反彈（空頭觸底）",
-      "expect": "+2.84% 30d (55.5% 漲, 空頭超賣)",
-      "quality_score": 51.45129264503123
-    },
-    {
-      "ticker": "3023",
-      "name": "信邦",
-      "close": 315.0,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.13>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 13.30155788872122
-    },
-    {
-      "ticker": "3694",
-      "name": "海華",
-      "close": 44.55,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.12>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 12.35731890892724
-    },
-    {
-      "ticker": "3706",
-      "name": "神達",
-      "close": 73.0,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.10>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 9.874640795450944
-    },
-    {
-      "ticker": "3005",
-      "name": "神基",
-      "close": 123.0,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.06>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 5.820884073779837
-    },
-    {
-      "ticker": "6550",
-      "name": "北極星藥業-KY",
-      "close": 20.9,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.05>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 4.5991756832406026
-    },
     {
       "ticker": "2451",
       "name": "創見",
-      "close": 291.5,
-      "level": "imm_bear",
-      "side": "bear",
-      "tag": "空頭+%B 1.03>1（假突破，反彈將失敗）",
-      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 2.628424295946587
+      "close": 293.0,
+      "level": 3,
+      "side": "bull",
+      "tag": "BB Expansion 突放（空頭末段反轉）BW=40.2%",
+      "expect": "+3.14% 30d (56.1% 漲, 空頭末段反轉)",
+      "quality_score": 40.219056477422036
     },
     {
       "ticker": "3702",
       "name": "大聯大",
-      "close": 87.5,
+      "close": 92.2,
       "level": "imm_bear",
       "side": "bear",
-      "tag": "空頭+%B 1.00>1（假突破，反彈將失敗）",
+      "tag": "空頭+%B 1.17>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 0.4404869938951208
+      "quality_score": 16.904944659375403
+    },
+    {
+      "ticker": "2851",
+      "name": "中再保",
+      "close": 45.2,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.09>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "quality_score": 9.043161185617762
+    },
+    {
+      "ticker": "3706",
+      "name": "神達",
+      "close": 73.3,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.01>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "quality_score": 1.0837463518670916
     }
   ],
   "source": "cloud (yfinance live)"
