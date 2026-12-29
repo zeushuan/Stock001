@@ -334991,10 +334991,66 @@
           "checked_at": null
         }
       }
+    },
+    {
+      "alert_date": "2026-12-29",
+      "ticker": "2801",
+      "name": "彰銀",
+      "market": "tw",
+      "level": 3,
+      "side": "bull",
+      "tag": "底部十字星 + RSI 25≤25 + ADX↑",
+      "expect": "+7.02% 30d (67.4% 漲)",
+      "entry_price": 22.75,
+      "outcomes": {
+        "5d": {
+          "close": null,
+          "ret_pct": null,
+          "checked_at": null
+        },
+        "15d": {
+          "close": null,
+          "ret_pct": null,
+          "checked_at": null
+        },
+        "30d": {
+          "close": null,
+          "ret_pct": null,
+          "checked_at": null
+        }
+      }
+    },
+    {
+      "alert_date": "2026-12-29",
+      "ticker": "4739",
+      "name": "康普",
+      "market": "tw",
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "空頭+%B 1.03>1（假突破，反彈將失敗）",
+      "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
+      "entry_price": 70.5,
+      "outcomes": {
+        "5d": {
+          "close": null,
+          "ret_pct": null,
+          "checked_at": null
+        },
+        "15d": {
+          "close": null,
+          "ret_pct": null,
+          "checked_at": null
+        },
+        "30d": {
+          "close": null,
+          "ret_pct": null,
+          "checked_at": null
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-29 04:10:49",
-  "total_alerts": 10853,
+  "last_updated": "2026-12-29 13:46:56",
+  "total_alerts": 10855,
   "stats": {
     "tw_2_bear": {
       "5d": {
@@ -335286,5 +335342,5 @@
       }
     }
   },
-  "last_outcomes_update": "2026-12-29 04:11:12"
+  "last_outcomes_update": "2026-12-29 13:47:02"
 }
