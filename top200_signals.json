@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-29",
-  "computed_at": "2026-12-29 13:46:44",
+  "updated_at": "2026-12-30",
+  "computed_at": "2026-12-30 02:33:56",
   "top200_total": 200,
   "entry": [
     {
       "ticker": "6214",
       "name": "精誠",
-      "close": 215.5,
-      "rsi": 60.8,
-      "ema20_cross_days": 8,
-      "delta": 14.3,
-      "sig": "T1 8d",
+      "close": 237.0,
+      "rsi": 68.6,
+      "ema20_cross_days": 9,
+      "delta": 25.7,
+      "sig": "T1 9d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -24,11 +24,11 @@
     {
       "ticker": "6285",
       "name": "啟碁",
-      "close": 265.0,
-      "rsi": 61.8,
-      "ema20_cross_days": 6,
-      "delta": 11.3,
-      "sig": "T1 6d",
+      "close": 269.0,
+      "rsi": 63.0,
+      "ema20_cross_days": 7,
+      "delta": 7.8,
+      "sig": "T1 7d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -42,11 +42,11 @@
     {
       "ticker": "2049",
       "name": "上銀",
-      "close": 398.0,
-      "rsi": 65.2,
-      "ema20_cross_days": 5,
-      "delta": 19.7,
-      "sig": "T1 5d",
+      "close": 386.0,
+      "rsi": 61.7,
+      "ema20_cross_days": 6,
+      "delta": 11.7,
+      "sig": "T1 6d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -60,11 +60,11 @@
     {
       "ticker": "3005",
       "name": "神基",
-      "close": 127.0,
-      "rsi": 74.1,
-      "ema20_cross_days": 3,
-      "delta": 8.1,
-      "sig": "T1 3d",
+      "close": 126.0,
+      "rsi": 71.9,
+      "ema20_cross_days": 4,
+      "delta": 7.7,
+      "sig": "T1 4d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -78,11 +78,11 @@
     {
       "ticker": "3023",
       "name": "信邦",
-      "close": 323.5,
-      "rsi": 68.5,
-      "ema20_cross_days": 3,
-      "delta": 3.7,
-      "sig": "T1 3d",
+      "close": 310.0,
+      "rsi": 59.5,
+      "ema20_cross_days": 4,
+      "delta": -3.9,
+      "sig": "T1 4d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -96,11 +96,11 @@
     {
       "ticker": "6550",
       "name": "北極星藥業-KY",
-      "close": 17.15,
-      "rsi": 56.8,
-      "ema20_cross_days": 3,
-      "delta": 2.4,
-      "sig": "T1 3d",
+      "close": 17.4,
+      "rsi": 57.7,
+      "ema20_cross_days": 4,
+      "delta": 7.4,
+      "sig": "T1 4d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -109,34 +109,40 @@
         "EMA5>EMA20",
         "雙均線都升"
       ],
-      "alerts": []
+      "alerts": [
+        {
+          "level": 4,
+          "side": "bull",
+          "tag": "倒鎚 + 距 SMA200 -26%",
+          "expect": "+7.85% 30d (64.5% 漲)",
+          "quality_score": 26.34994744911683
+        }
+      ]
     },
     {
       "ticker": "1795",
       "name": "美時",
-      "close": 159.0,
-      "rsi": 56.0,
-      "ema20_cross_days": 2,
-      "delta": -9.7,
-      "sig": "T1 2d",
-      "t3_confidence": 5,
+      "close": 159.5,
+      "rsi": 56.3,
+      "ema20_cross_days": 3,
+      "delta": -10.1,
+      "sig": "T1 3d",
+      "t3_confidence": 3,
       "t3_confidence_hits": [
         "close>EMA20",
         "EMA20上升",
-        "EMA5上升",
-        "EMA5>EMA20",
-        "雙均線都升"
+        "EMA5>EMA20"
       ],
       "alerts": []
     },
     {
       "ticker": "2451",
       "name": "創見",
-      "close": 301.5,
-      "rsi": 70.7,
-      "ema20_cross_days": 2,
-      "delta": 4.0,
-      "sig": "T1 2d",
+      "close": 300.5,
+      "rsi": 70.0,
+      "ema20_cross_days": 3,
+      "delta": 3.8,
+      "sig": "T1 3d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
         "close>EMA20",
@@ -150,10 +156,46 @@
     {
       "ticker": "2851",
       "name": "中再保",
-      "close": 49.5,
-      "rsi": 66.8,
+      "close": 48.45,
+      "rsi": 62.4,
+      "ema20_cross_days": 2,
+      "delta": 6.3,
+      "sig": "T1 2d",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "1519",
+      "name": "華城",
+      "close": 661.0,
+      "rsi": 66.9,
       "ema20_cross_days": 1,
-      "delta": 7.7,
+      "delta": -4.3,
+      "sig": "T1 1d",
+      "t3_confidence": 5,
+      "t3_confidence_hits": [
+        "close>EMA20",
+        "EMA20上升",
+        "EMA5上升",
+        "EMA5>EMA20",
+        "雙均線都升"
+      ],
+      "alerts": []
+    },
+    {
+      "ticker": "2374",
+      "name": "佳能",
+      "close": 63.3,
+      "rsi": 61.9,
+      "ema20_cross_days": 1,
+      "delta": -4.8,
       "sig": "T1 1d",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -171,10 +213,10 @@
     {
       "ticker": "4576",
       "name": "大銀微系統",
-      "close": 301.5,
-      "rsi": 64.9,
-      "ema20_cross_days": 14,
-      "delta": 28.8,
+      "close": 297.0,
+      "rsi": 63.3,
+      "ema20_cross_days": 15,
+      "delta": 26.4,
       "sig": "—",
       "t3_confidence": 5,
       "t3_confidence_hits": [
@@ -187,22 +229,32 @@
       "alerts": []
     }
   ],
-  "wait_count": 187,
+  "wait_count": 186,
   "alerts": [
     {
-      "ticker": "2801",
-      "name": "彰銀",
-      "close": 22.75,
-      "level": 3,
+      "ticker": "2485",
+      "name": "兆赫",
+      "close": 33.7,
+      "level": 4,
       "side": "bull",
-      "tag": "底部十字星 + RSI 25≤25 + ADX↑",
-      "expect": "+7.02% 30d (67.4% 漲)",
-      "quality_score": 25.24303384609479
+      "tag": "倒鎚 + 距 SMA200 -33%",
+      "expect": "+7.85% 30d (64.5% 漲)",
+      "quality_score": 32.62088587355514
+    },
+    {
+      "ticker": "6550",
+      "name": "北極星藥業-KY",
+      "close": 17.4,
+      "level": 4,
+      "side": "bull",
+      "tag": "倒鎚 + 距 SMA200 -26%",
+      "expect": "+7.85% 30d (64.5% 漲)",
+      "quality_score": 26.34994744911683
     },
     {
       "ticker": "3661",
       "name": "世芯-KY",
-      "close": 3855.0,
+      "close": 3875.0,
       "level": 2,
       "side": "bear",
       "tag": "BB M 頂（雙觸上軌+二次更低+跌破中軌）",
@@ -210,34 +262,44 @@
       "quality_score": 30.0
     },
     {
-      "ticker": "9927",
-      "name": "泰銘",
-      "close": 52.7,
+      "ticker": "4169",
+      "name": "泰宗",
+      "close": 114.0,
       "level": "imm_bear",
       "side": "bear",
-      "tag": "空頭+%B 1.11>1（假突破，反彈將失敗）",
+      "tag": "空頭+%B 1.07>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 10.860513945286868
+      "quality_score": 7.0758179148143086
     },
     {
-      "ticker": "4739",
-      "name": "康普",
-      "close": 70.5,
+      "ticker": "9927",
+      "name": "泰銘",
+      "close": 52.8,
       "level": "imm_bear",
       "side": "bear",
       "tag": "空頭+%B 1.03>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 3.064933143349677
+      "quality_score": 2.760610325684553
     },
     {
-      "ticker": "1519",
-      "name": "華城",
-      "close": 671.0,
+      "ticker": "3010",
+      "name": "華立",
+      "close": 119.5,
       "level": "imm_bear",
       "side": "bear",
       "tag": "空頭+%B 1.02>1（假突破，反彈將失敗）",
       "expect": "+0.34% 30d (43.1% 漲, 弱反彈警告)",
-      "quality_score": 1.8067332473691522
+      "quality_score": 2.3749199222443735
+    },
+    {
+      "ticker": "1476",
+      "name": "儒鴻",
+      "close": 375.5,
+      "level": "imm_bear",
+      "side": "bear",
+      "tag": "即將: 三隻烏鴉 + 距高 7.4%（差到 <5%）",
+      "expect": "價再升即達 ★★★★",
+      "quality_score": -7.398273736128237
     }
   ],
   "source": "cloud (yfinance live)"
